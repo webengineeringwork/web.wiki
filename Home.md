@@ -2,7 +2,8 @@
 
 <b>Welcome to the webengineering wiki!</b>  
 <hr>
-[项目运行结果](fenlan96.com)  
+
+[项目运行结果](fenlan96.com/)  
 [项目参与人员与运行配置](https://github.com/webengineeringwork/web)  
 [项目代码](https://github.com/webengineeringwork/bookshop)  
 
