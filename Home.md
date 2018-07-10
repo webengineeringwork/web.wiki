@@ -13,6 +13,8 @@
 [软件需求规格说明书](https://github.com/webengineeringwork/web/tree/master/task3)  
 * task4  
 [项目建模](https://github.com/webengineeringwork/web/tree/master/task4)  
+* task5
+[架构设计](https://github.com/webengineeringwork/web/tree/master/task5)  
 * task6  
 [应用设计](https://github.com/webengineeringwork/web/tree/master/task6)  
 * task8  
